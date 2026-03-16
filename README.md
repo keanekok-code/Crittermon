@@ -1,2 +1,2 @@
 # Crittermon
-A Roblox tycoon of pokemon
+THE Crittermon Tycoon
